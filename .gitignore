@@ -1,0 +1,5 @@
+/bin/
+/dist/
+/probe/bin/
+/probe/out/
+*.cofre-tmp
